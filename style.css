@@ -1,4 +1,3 @@
-
 /* =====================================
    BEST UNIFORM EXPORT
    CARTE DE VISITE PROFESSIONNELLE
@@ -13,6 +12,10 @@
     --muted: #788796;
     --line: #e7edf1;
     --white: #ffffff;
+
+    /* Couleurs des réseaux sociaux */
+    --facebook: #1877F2;
+    --linkedin: #0A66C2;
 }
 
 
@@ -88,10 +91,7 @@ body {
 }
 
 
-
-
 .section-label {
-
     color: var(--green);
 
     font-size: 10px;
@@ -103,7 +103,6 @@ body {
 }
 
 .profile-info h1 {
-
     color: var(--blue);
 
     font-size: 34px;
@@ -122,7 +121,6 @@ body {
 /* POSTE */
 
 .role {
-
     margin-top: 12px;
 
     color: var(--blue);
@@ -132,7 +130,6 @@ body {
 }
 
 .english-role {
-
     margin-top: 5px;
 
     color: var(--blue-light);
@@ -155,10 +152,10 @@ body {
     object-fit: contain;
 }
 
+
 /* SEPARATEUR */
 
 .rule {
-
     width: 100%;
     height: 1px;
 
@@ -171,12 +168,10 @@ body {
 ===================================== */
 
 .contact-list {
-
     padding: 15px 0;
 }
 
 .contact-row {
-
     display: flex;
 
     align-items: center;
@@ -190,7 +185,6 @@ body {
     color: inherit;
 
     border-bottom: 1px solid #f0f3f6;
-
 }
 
 .contact-row:last-child {
@@ -201,7 +195,6 @@ body {
 /* ICONES */
 
 .icon {
-
     width: 43px;
     height: 43px;
 
@@ -228,7 +221,6 @@ body {
 /* TEXTES */
 
 .contact-copy {
-
     flex: 1;
 
     display: flex;
@@ -241,14 +233,12 @@ body {
 }
 
 .contact-copy small {
-
     color: var(--muted);
 
     font-size: 12px;
 }
 
 .contact-copy strong {
-
     color: var(--ink);
 
     font-size: 14px;
@@ -256,14 +246,12 @@ body {
     font-weight: 600;
 
     overflow-wrap: anywhere;
-
 }
 
 
 /* FLECHE */
 
 .arrow {
-
     margin-left: auto;
 
     color: #9aabb8;
@@ -277,16 +265,13 @@ body {
 /* EFFET SURVOL */
 
 .contact-row[href]:hover .icon {
-
     background: var(--green);
 
     color: white;
 }
 
 .contact-row[href]:hover .arrow {
-
     color: var(--green);
-
 }
 
 
@@ -295,19 +280,18 @@ body {
 ===================================== */
 
 .address-row {
-
     align-items: flex-start;
 
-    padding: 17px 0;
+    padding: 17px 0 10px;
+
+    border-bottom: none;
 }
 
 .address-row .icon {
-
     margin-top: 2px;
 }
 
 .map-link {
-
     width: fit-content;
 
     margin-top: 6px;
@@ -318,13 +302,68 @@ body {
     font-weight: 600;
 
     text-decoration: none;
-
 }
 
 .map-link:hover {
-
     text-decoration: underline;
+}
 
+
+/* =====================================
+   RESEAUX SOCIAUX (COULEURS ORIGINALES)
+===================================== */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+
+    padding: 5px 0 10px;
+}
+
+.social-link {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 12px;
+
+    background: #eef4f8;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.social-link svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Couleur de chaque réseau */
+
+.social-link.facebook {
+    color: var(--facebook);
+}
+
+.social-link.linkedin {
+    color: var(--linkedin);
+}
+
+/* Instagram : le dégradé est défini directement dans le SVG */
+
+/* Survol : les couleurs restent visibles */
+
+.social-link:hover {
+    background: var(--white);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 16px rgba(36, 71, 127, 0.18);
 }
 
 
@@ -333,7 +372,6 @@ body {
 ===================================== */
 
 .card-footer {
-
     display: flex;
 
     justify-content: center;
@@ -356,21 +394,18 @@ body {
 }
 
 .footer-dot {
-
     width: 5px;
     height: 5px;
 
     border-radius: 50%;
 
     background: var(--green);
-
 }
 
 
 /* TEXTE SOUS LA CARTE */
 
 .page-note {
-
     margin-top: 17px;
 
     color: var(--muted);
@@ -378,7 +413,6 @@ body {
     font-size: 11px;
 
     text-align: center;
-
 }
 
 
@@ -393,81 +427,73 @@ body {
     }
 
     .business-card {
-
         padding: 28px 20px 22px;
 
         border-radius: 16px;
-
     }
 
     .profile-header {
-
         gap: 8px;
 
         padding: 20px 0 25px;
-
     }
 
     .profile-info h1 {
-
         font-size: 25px;
-
     }
 
     .section-label {
-
         font-size: 9px;
-
     }
 
     .role {
-
         font-size: 12px;
-
     }
 
     .english-role {
-
         font-size: 11px;
-
     }
 
     /* LOGO PLUS PETIT SUR TELEPHONE */
 
     .brand {
-
         flex: 0 0 85px;
 
         width: 85px;
         max-width: 85px;
-
     }
 
     .brand-logo {
-
         width: 85px !important;
         max-width: 85px !important;
 
         max-height: 55px;
-
     }
 
     .contact-row {
-
         gap: 11px;
-
     }
 
     .contact-copy strong {
-
         font-size: 12px;
+    }
 
+    /* RESEAUX SOCIAUX SUR TELEPHONE */
+
+    .social-link {
+        width: 38px;
+        height: 38px;
+
+        border-radius: 10px;
+    }
+
+    .social-link svg {
+        width: 18px;
+        height: 18px;
     }
 
     .card-footer {
-
         font-size: 8px;
-
     }
 
 }
